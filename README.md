@@ -6,8 +6,7 @@
 
 <div align="center">
 
-<img src="assets/avatar.webp" width="27
-0">
+<img src="assets/avatar.webp" width="240">
 
 <small>信息栏头像：Vtuber 时期友人所绘</small>
 
