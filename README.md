@@ -45,7 +45,7 @@
 </tr>
 <tr>
 <td bgcolor="#F0F7FF" width="220">这个用户不写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>萌娘百科</b>。<br><small>名义：南殇芙</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>Bilibili</b>。<br><small>名义：Nesarf_Mollor</small></td>
 </tr>
 </table>
 
