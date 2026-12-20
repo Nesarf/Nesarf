@@ -30,9 +30,9 @@
 
 <img align="right" src="assets/sigil.webp" width="180">
 
-这里是 **Nesarf_Mollor**。Composer 与 Novelist：主做流派是 HDM 和 Symphony；写的主要是轻小说和散文。喜欢叙事诗式的风格与沉浸感氛围的音乐，2017 年起推 V。
+这里是 **Nesarf_Mollor**。是 Composer 与 Novelist：主做的音乐流派是 HDM 和 Symphony；擅长的文体主要是轻小说和散文，也会写诗歌。喜欢叙事诗式类的音乐风格与沉浸感氛围的音乐声场设计，2016 年知道 Vtuber，次年开始 DD 。
 
-自 2014 年 10 月 12 日起独立作编曲至今。使用 DeepSeek 进行工具与程序开发，并以「南殇芙」的名义在萌娘百科编辑条目。隶属于无政府研学会聖夢幽庭（S.M.Y.T.），主理独立音乐社团 CyroNLapheR。
+自 2014 年 10 月 12 日起独立作编曲至今。使用 DeepSeek 进行工具与程序的许愿，用Nesarf_Mollor的名对外发布各种作品，并以「南殇芙」的名义在萌娘百科编辑条目。隶属于无政府研学会聖夢幽庭（S.M.Y.T.），是独立音乐社团 CyroNLapheR 的主催。
 
 自述：码字的、写曲子的、玩GAL的、看音MAD的、人怪心善。
 
@@ -53,23 +53,39 @@
 
 ## 2 经历
 
-- **2014 年**：10 月 12 日，开始独立作编曲。
-- **2015 年**：Mikufans 旧账号因操作失误丢失，建立新账号 Nesarf_Mollor。
-- **2016 年**：12 月，发现绊爱，开始推 V。
-- **2017 年**：正式开始 DD；给多位 Vtuber 写过同人曲，参与过国内社团运营与游戏运营策划。
-- **此后**：主理独立音乐社团 CyroNLapheR；创立无政府研学会聖夢幽庭（S.M.Y.T.）；以「南殇芙」名义编辑萌娘百科。
-- **至今**：Cos一条区ing
+- **2005年**：在家庭熏陶下接触魔兽和奇迹，逐渐熟悉 PC 使用。
+- **2006年**：通过光盘接触番剧。
+- **2007年**：接触番剧《魔卡少女樱》，第一次产生查阅相关资料的想法，于是便在阿宅的道路上一发不可收拾。
+- **2008年**：开始学习钢琴。
+- **2009年**：接触刊物《动漫水晶》，入坑东方 Project 。
+- **2011年**：接触 Niconico 和 Mikufans ，创建了第一个 Mikufans 账号，开始学习文学创作。
+- **2012年**：开始学习作编曲技术，认识了很多乐器，接触 VOCALOID 制作，音乐成为日常生活的一部分。
+- **2013年**：开始进行文学创作。
+- **2014年**：开始以纸笔创作的方式进行独立作编曲。
+- **2015年**： Mikufans 旧账号因操作失误丢失，建立新账号 Nesarf_Mollor ，开始学习打击乐，接触音游。
+- **2016年**：接触 Cubase ，未能用顺手，但第一次用 DAW 做出数字音乐，，发现绊爱。
+- **2017年**：正式成为 UP 主和 DD ，从此这个人的人生就毁了。
+- **2018年**：接触 FL Studio ，正式开始用 DAW 作编曲，老家发大水把手写乐谱全部泡毁，接触 MuseDash 。
+- **2019年**：创立无政府研学会聖夢幽庭（ S.M.Y.T. ），接触 Phigros 和 Lanota 。
+- **2020年**：接触 Arcaea 等多款音游，见证鲸落。
+- **2021年**：创立独立音乐社团 CyroNLapheR ，开始学习混音技术。
+- **2022年**：开始参与民间周年庆、新春会等企划，入坑碧蓝档案，开始陪跑音游公募。
+- **2023年**：开始进行 Momotalk 创作。
+- **2024年**：第一次参与碧蓝档案新春会的制作，第一次制作专辑并进行场贩，逐渐认识各地曲师。
+- **2025年**：接触学园偶像大师和赛马娘。
+- **2026年**：第一次参与 CM ，接触 Vibe Coding ，入坑明日方舟。
+- **现状**：Cos 一条区 ing 。
 
 <details>
 <summary>黑幕（点击展开）</summary>
-古怪但心善；对特别在意的东西，会说出相当辛辣的话。
+古怪但心善，对特别在意的东西会说出相当辛辣的话，。
 </details>
 
 ## 3 曲风
 
 CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打：
 
-- **硬重速**：HDM / Industrial / DnB
+- **硬派高速音乐**：HDM / Industrial / DnB
 - **俱乐部舞曲**：Techno / Trance / Rave
 - **新式古典乐**：Classical / Symphony（以 JRPG / Galgame / Anime 风格趋势为导向的世界民族乐）
 - 各种注重氛围与能量的中高速（BPM≥140）流派，亦对其他领域有些许涉猎。
@@ -111,7 +127,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 <tr><td bgcolor="#D6E8FF" width="80"><b>相关条目</b></td><td>聖夢幽庭（S.M.Y.T.） · <a href="https://www.dizzylab.net/l/CyroNLapheR/">CyroNLapheR</a> · <a href="https://github.com/Nesarf/Himeyuri">Himeyuri</a> · <a href="https://github.com/Nesarf/Yunooka">Yunooka</a><br><a href="https://github.com/Nesarf/Kohane-Index-Desuno">Kohane-Index-Desuno</a> · <a href="https://github.com/Nesarf/mega-index-map">mega-index-map</a></td></tr>
 </table>
 
-**分类**：同人音乐人 / <s>程序员</s> / 萌娘百科编辑者
+**分类**：同人音乐人 / <s>许愿式程序员</s> / Bilibili UP主 / 大肥鱼你什么时候才会用Blender帮我做篇啊QWQ
 
 ![last-commit](https://img.shields.io/github/last-commit/Nesarf/Nesarf)
 
