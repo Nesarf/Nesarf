@@ -44,12 +44,12 @@
 
 <table border="1" bordercolor="#99CCFF" cellpadding="5" cellspacing="0">
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Composer</b>。<br><small>主做流派为 HDM 与 Symphony</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b>。<br><small>擅长写轻小说、散文与诗歌</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Composer</b> 。<br><small>主做流派为 HDM 与 Symphony</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b> 。<br><small>擅长写轻小说、散文与诗歌</small></td>
 </tr>
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户不会写 <b>代码</b>。<br><small>用 DeepSeek Harness 做工具与独立开发</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>bilibili</b>。<br><small>名义：Nesarf_Mollor</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户不会写 <b>代码</b> 。<br><small>用 DeepSeek Harness 做工具与独立开发</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>bilibili</b> 。<br><small>名义：Nesarf_Mollor</small></td>
 </tr>
 </table>
 
