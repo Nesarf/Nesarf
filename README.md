@@ -28,7 +28,7 @@
 
 ## 1 简介
 
-<img align="right" src="assets/sigil.webp" width="170">
+<img align="right" src="assets/sigil.webp" width="180">
 
 这里是 **Nesarf_Mollor**。Composer 与 Novelist：主做流派是 HDM 和 Symphony；写的主要是轻小说和散文。喜欢叙事诗式的风格与沉浸感氛围的音乐，2017 年起推 V。
 
@@ -44,7 +44,7 @@
 <td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b>。<br><small>写轻小说与散文</small></td>
 </tr>
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户会写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户不写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
 <td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>萌娘百科</b>。<br><small>名义：南殇芙</small></td>
 </tr>
 </table>
@@ -72,7 +72,7 @@ CyroNLapheR 是隶属于聖夢幽庭的独立音乐社团，主打：
 - **硬重速**：HDM / Industrial / DnB
 - **俱乐部舞曲**：Techno / Trance / Rave
 - **传统古典乐**：Classical / Symphony（以 JRPG / Galgame / Anime 风格趋势为导向的世界民族乐）
-- 各种注重氛围与能量的中高速（BPM≥135）流派，亦对其他领域有些许涉猎。
+- 各种注重氛围与能量的中高速（BPM≥140）流派，亦对其他领域有些许涉猎。
 
 ## 4 开发
 
