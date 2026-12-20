@@ -41,10 +41,10 @@
 <table border="1" bordercolor="#99CCFF" cellpadding="5" cellspacing="0">
 <tr>
 <td bgcolor="#F0F7FF" width="220">这个用户是 <b>Composer</b>。<br><small>主做 HDM 与 Symphony</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b>。<br><small>写轻小说与散文</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b>。<br><small>写轻小说、散文与诗歌</small></td>
 </tr>
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户不写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户不会写 <b>代码</b>。<br><small>用 DeepSeek Harness 做工具与开发</small></td>
 <td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>Bilibili</b>。<br><small>名义：Nesarf_Mollor</small></td>
 </tr>
 </table>
