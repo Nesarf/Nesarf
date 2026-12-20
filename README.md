@@ -14,7 +14,7 @@
 <tr><th colspan="2" bgcolor="#D6E8FF">基本资料</th></tr>
 <tr><td bgcolor="#F0F7FF" width="80"><b>名义</b></td><td>Nesarf_Mollor</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>别号</b></td><td>NesarfDX / Nesarf / 南殇芙 / ネサーフ</td></tr>
-<tr><td bgcolor="#F0F7FF"><b>身份</b></td><td>Composer / Novelist / 开发者 / 萌百编辑者</td></tr>
+<tr><td bgcolor="#F0F7FF"><b>身份</b></td><td>Composer / Novelist / 独立开发者 / UP主</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>所属团体</b></td><td>聖夢幽庭（S.M.Y.T.）</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>音乐社团</b></td><td>CyroNLapheR</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>主要曲风</b></td><td>HDM / Symphony / Rave / Classical / DnB</td></tr>
@@ -30,9 +30,13 @@
 
 <img align="right" src="assets/sigil.webp" width="180">
 
-这里是 **Nesarf_Mollor**。是 Composer 与 Novelist：主做的音乐流派是 HDM 和 Symphony；擅长的文体主要是轻小说和散文，也会写诗歌。喜欢叙事诗式类的音乐风格与沉浸感氛围的音乐声场设计，2016 年知道 Vtuber，次年开始 DD 。
+这里是 **Nesarf_Mollor**。是 Composer 与 Novelist：主做的音乐流派是 HDM 和 Symphony ；擅长的文体主要是轻小说和散文，也会写诗歌。喜欢叙事诗式类的音乐风格与沉浸感氛围的音乐声场设计，2016 年发现绊爱并以此知道 Vtuber ，次年开始 DD 。
 
-自 2014 年 10 月 12 日起独立作编曲至今。使用 DeepSeek 进行工具与程序的许愿，用Nesarf_Mollor的名对外发布各种作品，并以「南殇芙」的名义在萌娘百科编辑条目。隶属于无政府研学会聖夢幽庭（S.M.Y.T.），是独立音乐社团 CyroNLapheR 的主催。
+自2014年10月12日起独立作编曲至今，用 Nesarf_Mollor 的名对外发布各种作品。
+
+隶属于无政府研学会聖夢幽庭（ S.M.Y.T. ），是独立音乐社团 CyroNLapheR 的主催。
+
+使用 DeepSeek Harness 进行工具与程序的许愿。
 
 自述：码字的、写曲子的、玩GAL的、看音MAD的、人怪心善。
 
@@ -45,7 +49,7 @@
 </tr>
 <tr>
 <td bgcolor="#F0F7FF" width="220">这个用户不会写 <b>代码</b>。<br><small>用 DeepSeek Harness 做工具与独立开发</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>Bilibili</b>。<br><small>名义：Nesarf_Mollor</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>bilibili</b>。<br><small>名义：Nesarf_Mollor</small></td>
 </tr>
 </table>
 
@@ -88,7 +92,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 - **硬派高速音乐**：HDM / Industrial / DnB
 - **俱乐部舞曲**：Techno / Trance / Rave
 - **新式古典乐**：Classical / Symphony（以 JRPG / Galgame / Anime 风格趋势为导向的世界民族乐）
-- 各种注重氛围与能量的中高速（BPM≥140）流派，亦对其他领域有些许涉猎。
+- 各种注重氛围与能量的中高速（BPM ≥ 140）流派，亦对其他领域有些许涉猎。
 
 ## 4 开发
 
@@ -97,7 +101,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 - [Himeyuri](https://github.com/Nesarf/Himeyuri) — 通用编程语言 HMYR
 - [Yunooka](https://github.com/Nesarf/Yunooka) — 操作系统
 - [Hiou-Rengo](https://github.com/Nesarf/Hiou-Rengo) — HIREN 开发平台与 SDK
-- [Kohane-Index-Desuno](https://github.com/Nesarf/Kohane-Index-Desuno) — 跨 harness 索引核心（MCP + CLI）
+- [Kohane-Index-Desuno](https://github.com/Nesarf/Kohane-Index-Desuno) — 跨 Harness 索引核心（MCP + CLI）
 - [mega-index-map](https://github.com/Nesarf/mega-index-map) — 跨工作区 Library 插件
 - [volcano-separator](https://github.com/Nesarf/volcano-separator) — 进程守护与系统透明化
 - [Ichiwatashi](https://github.com/Nesarf/Ichiwatashi) — 像素画工具
@@ -126,7 +130,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 <tr><td bgcolor="#D6E8FF" width="80"><b>相关条目</b></td><td>聖夢幽庭（S.M.Y.T.） · <a href="https://www.dizzylab.net/l/CyroNLapheR/">CyroNLapheR</a> · <a href="https://github.com/Nesarf/Himeyuri">Himeyuri</a> · <a href="https://github.com/Nesarf/Yunooka">Yunooka</a><br><a href="https://github.com/Nesarf/Kohane-Index-Desuno">Kohane-Index-Desuno</a> · <a href="https://github.com/Nesarf/mega-index-map">mega-index-map</a></td></tr>
 </table>
 
-**分类**：同人音乐人 / <s>许愿式开发者</s> / Bilibili UP主 / 大肥鱼你什么时候才会用Blender帮我做篇啊QWQ
+**分类**：同人音乐人 / <s>许愿式开发者</s> / bilibili UP主 / 大肥鱼你什么时候才会用Blender帮我做篇啊QWQ
 
 ![last-commit](https://img.shields.io/github/last-commit/Nesarf/Nesarf)
 
