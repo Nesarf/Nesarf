@@ -71,7 +71,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 
 - **硬重速**：HDM / Industrial / DnB
 - **俱乐部舞曲**：Techno / Trance / Rave
-- **传统古典乐**：Classical / Symphony（以 JRPG / Galgame / Anime 风格趋势为导向的世界民族乐）
+- **新式古典乐**：Classical / Symphony（以 JRPG / Galgame / Anime 风格趋势为导向的世界民族乐）
 - 各种注重氛围与能量的中高速（BPM≥140）流派，亦对其他领域有些许涉猎。
 
 ## 4 开发
