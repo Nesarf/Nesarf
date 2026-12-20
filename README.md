@@ -57,16 +57,16 @@
 - **2006年**：通过光盘接触番剧。
 - **2007年**：接触番剧《魔卡少女樱》，第一次产生查阅相关资料的想法，于是便在阿宅的道路上一发不可收拾。
 - **2008年**：开始学习钢琴。
-- **2009年**：接触刊物《动漫水晶》，入坑东方 Project 。
+- **2009年**：接触刊物《动漫水晶》，入坑《东方Project》。
 - **2011年**：接触 Niconico 和 Mikufans ，创建了第一个 Mikufans 账号，开始学习文学创作。
 - **2012年**：开始学习作编曲技术，认识了很多乐器，接触 VOCALOID 制作，音乐成为日常生活的一部分。
 - **2013年**：开始进行文学创作。
 - **2014年**：开始以纸笔创作的方式进行独立作编曲。
 - **2015年**： Mikufans 旧账号因操作失误丢失，建立新账号 Nesarf_Mollor ，开始学习打击乐，接触音游。
 - **2016年**：接触 Cubase ，未能用顺手，但第一次用 DAW 做出数字音乐，，发现绊爱。
-- **2017年**：正式成为 UP 主和 DD ，从此这个人的人生就毁了。
+- **2017年**：正式成为 UP主 和 DD ，从此这个人的人生就毁了。
 - **2018年**：接触 FL Studio ，正式开始用 DAW 作编曲，老家发大水把手写乐谱全部泡毁，接触 MuseDash 。
-- **2019年**：创立无政府研学会聖夢幽庭（ S.M.Y.T. ），接触 Phigros 和 Lanota 。
+- **2019年**：创立无政府研学会聖夢幽庭（S.M.Y.T.），接触 Phigros 和 Lanota 。
 - **2020年**：接触 Arcaea 等多款音游，见证鲸落。
 - **2021年**：创立独立音乐社团 CyroNLapheR ，开始学习混音技术。
 - **2022年**：开始参与民间周年庆、新春会等企划，入坑碧蓝档案，开始陪跑音游公募。
@@ -78,7 +78,7 @@
 
 <details>
 <summary>黑幕（点击展开）</summary>
-古怪但心善，对特别在意的东西会说出相当辛辣的话，。
+古怪但心善，对特别在意的东西会说出相当辛辣的话，对人际关系非常钝感。
 </details>
 
 ## 3 曲风
@@ -109,15 +109,14 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 
 ## 6 外部链接
 
-1. [SoundCloud](https://soundcloud.com/nesarfmollor)
-2. [dizzylab（CyroNLapheR）](https://www.dizzylab.net/l/CyroNLapheR/)
-3. [Booth](https://nesarfmollor.booth.pm/)
+1. [Soundcloud](https://soundcloud.com/nesarfmollor)
+2. [Dizzylab（CyroNLapheR）](https://www.dizzylab.net/l/CyroNLapheR/)
+3. [BOOTH](https://nesarfmollor.booth.pm/)
 4. [X（Twitter）](https://x.com/Nesarf_Mollor)
-5. [bilibili](https://space.bilibili.com/11247581)
+5. [Bilibili](https://space.bilibili.com/11247581)
 6. [网易云音乐](https://music.163.com/#/artist?id=37459218)
 7. [DLsite（CyroNLapheR）](https://www.dlsite.com/home/circle/profile/=/maker_id/RG01045755.html)
 8. [YouTube](https://www.youtube.com/@NesarfMollor)
-9. [萌娘百科（南殇芙）](https://zh.moegirl.org.cn/User:%E5%8D%97%E6%AE%87%E8%8A%99)
 
 ---
 
@@ -127,7 +126,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 <tr><td bgcolor="#D6E8FF" width="80"><b>相关条目</b></td><td>聖夢幽庭（S.M.Y.T.） · <a href="https://www.dizzylab.net/l/CyroNLapheR/">CyroNLapheR</a> · <a href="https://github.com/Nesarf/Himeyuri">Himeyuri</a> · <a href="https://github.com/Nesarf/Yunooka">Yunooka</a><br><a href="https://github.com/Nesarf/Kohane-Index-Desuno">Kohane-Index-Desuno</a> · <a href="https://github.com/Nesarf/mega-index-map">mega-index-map</a></td></tr>
 </table>
 
-**分类**：同人音乐人 / <s>许愿式程序员</s> / Bilibili UP主 / 大肥鱼你什么时候才会用Blender帮我做篇啊QWQ
+**分类**：同人音乐人 / <s>许愿式开发者</s> / Bilibili UP主 / 大肥鱼你什么时候才会用Blender帮我做篇啊QWQ
 
 ![last-commit](https://img.shields.io/github/last-commit/Nesarf/Nesarf)
 
