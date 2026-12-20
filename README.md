@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/avatar.webp" width="240">
+<img src="assets/avatar.webp" width="210">
 
 <small>信息栏头像：Vtuber 时期友人所绘</small>
 
@@ -40,12 +40,12 @@
 
 <table border="1" bordercolor="#99CCFF" cellpadding="5" cellspacing="0">
 <tr>
-<td bgcolor="#F0F7FF" width="200">这个用户是 <b>Composer</b>。<br><small>主做 HDM 与 Symphony</small></td>
-<td bgcolor="#F0F7FF" width="200">这个用户是 <b>Novelist</b>。<br><small>写轻小说与散文</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Composer</b>。<br><small>主做 HDM 与 Symphony</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b>。<br><small>写轻小说与散文</small></td>
 </tr>
 <tr>
-<td bgcolor="#F0F7FF" width="200">这个用户会写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
-<td bgcolor="#F0F7FF" width="200">这个用户常驻 <b>萌娘百科</b>。<br><small>名义：南殇芙</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户会写 <b>程序</b>。<br><small>用 DeepSeek 做工具与开发</small></td>
+<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>萌娘百科</b>。<br><small>名义：南殇芙</small></td>
 </tr>
 </table>
 
