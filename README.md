@@ -10,7 +10,7 @@
 
 <small>信息栏头像：Vtuber 时期友人所绘</small>
 
-<table border="1" bordercolor="#99CCFF" cellpadding="2" cellspacing="0" width="200">
+<table border="1" bordercolor="#99CCFF" cellpadding="4" cellspacing="0" width="200">
 <tr><th colspan="2" bgcolor="#D6E8FF">基本资料</th></tr>
 <tr><td bgcolor="#F0F7FF" width="80"><b>名义</b></td><td>Nesarf_Mollor</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>别号</b></td><td>NesarfDX / Nesarf / 南殇芙 / ネサーフ</td></tr>
