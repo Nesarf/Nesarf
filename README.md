@@ -12,7 +12,7 @@
 
 <table border="1" bordercolor="#99CCFF" cellpadding="4" cellspacing="0" width="200">
 <tr><th colspan="2" bgcolor="#D6E8FF">基本资料</th></tr>
-<tr><td bgcolor="#F0F7FF" width="80"><b>名义</b></td><td>Nesarf_Mollor</td></tr>
+<tr><td bgcolor="#F0F7FF" width="100"><b>名义</b></td><td>Nesarf_Mollor</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>别号</b></td><td>NesarfDX / Nesarf / 南殇芙 / ネサーフ</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>身份</b></td><td>Composer / Novelist / 独立开发者 / UP主</td></tr>
 <tr><td bgcolor="#F0F7FF"><b>所属团体</b></td><td>聖夢幽庭（S.M.Y.T.）</td></tr>
