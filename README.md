@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/avatar.webp" width="270">
+<img src="assets/avatar.webp" width="256">
 
 <small>信息栏头像：Vtuber 时期友人所绘</small>
 
@@ -32,7 +32,7 @@
 
 这里是 **Nesarf_Mollor**。是 Composer 与 Novelist：主做的音乐流派是 HDM 和 Symphony ；擅长的文体主要是轻小说和散文，也会写诗歌。喜欢叙事诗式类的音乐风格与沉浸感氛围的音乐声场设计，2016 年发现绊爱并以此知道 Vtuber ，次年开始 DD 。
 
-自2014年10月12日起独立作编曲至今，用 Nesarf_Mollor 的名对外发布各种作品。
+自2014年10月12日起独立作编曲至今，用 Nesarf_Mollor 的名义对外发布各种作品。
 
 隶属于无政府研学会聖夢幽庭（ S.M.Y.T. ），是独立音乐社团 CyroNLapheR 的主催。
 
@@ -44,12 +44,12 @@
 
 <table border="1" bordercolor="#99CCFF" cellpadding="5" cellspacing="0">
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Composer</b> 。<br><small>主做流派为 HDM 与 Symphony</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户是 <b>Novelist</b> 。<br><small>擅长写轻小说、散文与诗歌</small></td>
+<td bgcolor="#F0F7FF" width="180">这个用户是 <b>Composer</b> 。<br><small>主做流派为 HDM 与 Symphony</small></td>
+<td bgcolor="#F0F7FF" width="180">这个用户是 <b>Novelist</b> 。<br><small>擅长写轻小说、散文与诗歌</small></td>
 </tr>
 <tr>
-<td bgcolor="#F0F7FF" width="220">这个用户不会写 <b>代码</b> 。<br><small>用 DeepSeek Harness 做工具与独立开发</small></td>
-<td bgcolor="#F0F7FF" width="220">这个用户常驻 <b>bilibili</b> 。<br><small>名义：Nesarf_Mollor</small></td>
+<td bgcolor="#F0F7FF" width="180">这个用户不会写 <b>代码</b> 。<br><small>用 DeepSeek Harness 做工具与独立开发</small></td>
+<td bgcolor="#F0F7FF" width="180">这个用户常驻 <b>bilibili</b> 。<br><small>名义：Nesarf_Mollor</small></td>
 </tr>
 </table>
 
@@ -67,7 +67,7 @@
 - **2013年**：开始进行文学创作。
 - **2014年**：开始以纸笔创作的方式进行独立作编曲。
 - **2015年**： Mikufans 旧账号因操作失误丢失，建立新账号 Nesarf_Mollor ，开始学习打击乐，接触音游。
-- **2016年**：接触 Cubase ，未能用顺手，但第一次用 DAW 做出数字音乐，，发现绊爱。
+- **2016年**：接触 Cubase ，未能用顺手，但第一次用 DAW 做出数字音乐，发现绊爱。
 - **2017年**：正式成为 UP主 和 DD ，从此这个人的人生就毁了。
 - **2018年**：接触 FL Studio ，正式开始用 DAW 作编曲，老家发大水把手写乐谱全部泡毁，接触 MuseDash 。
 - **2019年**：创立无政府研学会聖夢幽庭（S.M.Y.T.），接触 Phigros 和 Lanota 。
@@ -96,7 +96,7 @@ CyroNLapheR 是隶属于聖夢幽庭（S.M.Y.T.）的独立音乐社团，主打
 
 ## 4 开发
 
-使用 DeepSeek 进行工具与程序开发，主要项目：
+使用 DeepSeek Harness 进行工具与程序的许愿，主要项目：
 
 - [Himeyuri](https://github.com/Nesarf/Himeyuri) — 通用编程语言 HMYR
 - [Yunooka](https://github.com/Nesarf/Yunooka) — 操作系统
