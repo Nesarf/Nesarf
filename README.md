@@ -28,7 +28,7 @@
 
 ## 1 简介
 
-<img align="right" src="assets/sigil.webp" width="180">
+<img align="right" src="assets/sigil.webp" width="200">
 
 这里是 **Nesarf_Mollor**。是 Composer 与 Novelist：主做的音乐流派是 HDM 和 Symphony ；擅长的文体主要是轻小说和散文，也会写诗歌。喜欢叙事诗式类的音乐风格与沉浸感氛围的音乐声场设计，2016 年发现绊爱并以此知道 Vtuber ，次年开始 DD 。
 
